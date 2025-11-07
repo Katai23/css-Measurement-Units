@@ -1,0 +1,22 @@
+/* Start coding here */
+.container {
+    width:100vw;
+    height:100vh;
+    padding: 50px;
+    color:lightgrey;
+}
+
+.box-1 {
+    height: 75%;
+    color:khaki;
+}
+
+.box-2 {
+    height: 50%;
+    color: orange;
+}
+
+.box-3 {
+    height: 50%;
+    color:cornflowerblue;
+}
